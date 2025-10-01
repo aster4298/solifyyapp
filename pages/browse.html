@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse - Solify</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Circular+Std:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-music"></i>
+                <span>Solify</span>
+            </div>
+        </div>
+        
+        <div class="nav-menu">
+            <div class="nav-section">
+                <a href="../index.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="search.html" class="nav-item">
+                    <i class="fas fa-search"></i>
+                    <span>Search</span>
+                </a>
+                <a href="library.html" class="nav-item">
+                    <i class="fas fa-book"></i>
+                    <span>Your Library</span>
+                </a>
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-compass"></i>
+                    <span>Browse</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <header class="top-bar">
+            <div class="nav-controls">
+                <button class="nav-btn" id="back-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="nav-btn" id="forward-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="user-controls">
+                <div class="upgrade-btn">
+                    <span>Upgrade</span>
+                </div>
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=32&h=32&fit=crop&crop=face" alt="User Avatar">
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Content Area -->
+        <div class="content-area">
+            <!-- Hero Banner -->
+            <section class="browse-hero">
+                <div class="hero-banner">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1200&h=400&fit=crop" alt="Featured Playlist">
+                    <div class="hero-overlay">
+                        <div class="hero-content">
+                            <span class="hero-label">Featured Playlist</span>
+                            <h1>Today's Biggest Hits</h1>
+                            <p>The most played songs right now. Updated daily.</p>
+                            <div class="hero-actions">
+                                <button class="btn-play-hero">
+                                    <i class="fas fa-play"></i>
+                                    Play
+                                </button>
+                                <button class="btn-follow">
+                                    <i class="fas fa-heart"></i>
+                                    Save
+                                </button>
+                                <button class="btn-more">
+                                    <i class="fas fa-ellipsis-h"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Trending Now -->
+            <section class="content-section">
+                <div class="section-header">
+                    <h2>Trending now</h2>
+                    <a href="#" class="show-all">Show all</a>
+                </div>
+                <div class="trending-grid">
+                    <div class="trending-item">
+                        <div class="trending-rank">1</div>
+                        <div class="trending-image">
+                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=80&h=80&fit=crop" alt="Trending">
+                        </div>
+                        <div class="trending-info">
+                            <h4>Blinding Lights</h4>
+                            <p>The Weeknd</p>
+                        </div>
+                        <div class="trending-stats">
+                            <span>2.4B streams</span>
+                        </div>
+                        <button class="play-btn-small">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="trending-item">
+                        <div class="trending-rank">2</div>
+                        <div class="trending-image">
+                            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=80&h=80&fit=crop" alt="Trending">
+                        </div>
+                        <div class="trending-info">
+                            <h4>Shape of You</h4>
+                            <p>Ed Sheeran</p>
+                        </div>
+                        <div class="trending-stats">
+                            <span>2.1B streams</span>
+                        </div>
+                        <button class="play-btn-small">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="trending-item">
+                        <div class="trending-rank">3</div>
+                        <div class="trending-image">
+                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=80&h=80&fit=crop" alt="Trending">
+                        </div>
+                        <div class="trending-info">
+                            <h4>Someone You Loved</h4>
+                            <p>Lewis Capaldi</p>
+                        </div>
+                        <div class="trending-stats">
+                            <span>1.8B streams</span>
+                        </div>
+                        <button class="play-btn-small">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="trending-item">
+                        <div class="trending-rank">4</div>
+                        <div class="trending-image">
+                            <img src="https://images.unsplash.com/photo-1520170350707-b2da59970118?w=80&h=80&fit=crop" alt="Trending">
+                        </div>
+                        <div class="trending-info">
+                            <h4>Watermelon Sugar</h4>
+                            <p>Harry Styles</p>
+                        </div>
+                        <div class="trending-stats">
+                            <span>1.6B streams</span>
+                        </div>
+                        <button class="play-btn-small">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="trending-item">
+                        <div class="trending-rank">5</div>
+                        <div class="trending-image">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=80&h=80&fit=crop" alt="Trending">
+                        </div>
+                        <div class="trending-info">
+                            <h4>Levitating</h4>
+                            <p>Dua Lipa</p>
+                        </div>
+                        <div class="trending-stats">
+                            <span>1.4B streams</span>
+                        </div>
+                        <button class="play-btn-small">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Popular Genres -->
+            <section class="content-section">
+                <div class="section-header">
+                    <h2>Popular genres</h2>
+                </div>
+                <div class="genres-grid">
+                    <div class="genre-card large" style="background: linear-gradient(135deg, #ff6b6b, #ee5a52);">
+                        <h3>Pop</h3>
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=120&h=120&fit=crop" alt="Pop">
+                    </div>
+                    <div class="genre-card" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <h3>Hip Hop</h3>
+                        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=100&h=100&fit=crop" alt="Hip Hop">
+                    </div>
+                    <div class="genre-card" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <h3>Rock</h3>
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=100&h=100&fit=crop" alt="Rock">
+                    </div>
+                    <div class="genre-card" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        <h3>Electronic</h3>
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=100&h=100&fit=crop" alt="Electronic">
+                    </div>
+                    <div class="genre-card" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                        <h3>R&B</h3>
+                        <img src="https://images.unsplash.com/photo-1520170350707-b2da59970118?w=100&h=100&fit=crop" alt="R&B">
+                    </div>
+                    <div class="genre-card" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+                        <h3>Country</h3>
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&h=100&fit=crop" alt="Country">
+                    </div>
+                </div>
+            </section>
+
+            <!-- New Releases -->
+            <section class="content-section">
+                <div class="section-header">
+                    <h2>New releases</h2>
+                    <a href="#" class="show-all">Show all</a>
+                </div>
+                <div class="releases-carousel">
+                    <div class="release-card">
+                        <div class="release-image">
+                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=160&h=160&fit=crop" alt="New Release">
+                            <div class="play-overlay">
+                                <button class="play-button">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="release-info">
+                            <h4>Dawn FM</h4>
+                            <p>The Weeknd</p>
+                            <span class="release-type">Album</span>
+                        </div>
+                    </div>
+                    
+                    <div class="release-card">
+                        <div class="release-image">
+                            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=160&h=160&fit=crop" alt="New Release">
+                            <div class="play-overlay">
+                                <button class="play-button">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="release-info">
+                            <h4>SOUR</h4>
+                            <p>Olivia Rodrigo</p>
+                            <span class="release-type">Album</span>
+                        </div>
+                    </div>
+                    
+                    <div class="release-card">
+                        <div class="release-image">
+                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=160&h=160&fit=crop" alt="New Release">
+                            <div class="play-overlay">
+                                <button class="play-button">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="release-info">
+                            <h4>Happier Than Ever</h4>
+                            <p>Billie Eilish</p>
+                            <span class="release-type">Album</span>
+                        </div>
+                    </div>
+                    
+                    <div class="release-card">
+                        <div class="release-image">
+                            <img src="https://images.unsplash.com/photo-1520170350707-b2da59970118?w=160&h=160&fit=crop" alt="New Release">
+                            <div class="play-overlay">
+                                <button class="play-button">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="release-info">
+                            <h4>Positions</h4>
+                            <p>Ariana Grande</p>
+                            <span class="release-type">Album</span>
+                        </div>
+                    </div>
+                    
+                    <div class="release-card">
+                        <div class="release-image">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=160&h=160&fit=crop" alt="New Release">
+                            <div class="play-overlay">
+                                <button class="play-button">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="release-info">
+                            <h4>Future Nostalgia</h4>
+                            <p>Dua Lipa</p>
+                            <span class="release-type">Album</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Charts -->
+            <section class="content-section">
+                <div class="section-header">
+                    <h2>Charts</h2>
+                    <a href="#" class="show-all">Show all</a>
+                </div>
+                <div class="card-grid">
+                    <div class="music-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=200&h=200&fit=crop" alt="Chart">
+                            <div class="play-overlay">
+                                <button class="play-button">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Top 50 Global</h3>
+                            <p>Your daily update of the most played tracks</p>
+                        </div>
+                    </div>
+                    
+                    <div class="music-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=200&h=200&fit=crop" alt="Chart">
+                            <div class="play-overlay">
+                                <button class="play-button">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Viral 50</h3>
+                            <p>The most viral tracks on Solify right now</p>
+                        </div>
+                    </div>
+                    
+                    <div class="music-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=200&h=200&fit=crop" alt="Chart">
+                            <div class="play-overlay">
+                                <button class="play-button">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>New Music Friday</h3>
+                            <p>The best new music, updated every Friday</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Now Playing Bar -->
+    <div class="now-playing-bar">
+        <div class="track-info">
+            <div class="track-image">
+                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=56&h=56&fit=crop" alt="Current Track">
+            </div>
+            <div class="track-details">
+                <div class="track-name">Choose a song</div>
+                <div class="track-artist">Select music to play</div>
+            </div>
+            <button class="heart-btn">
+                <i class="fas fa-heart"></i>
+            </button>
+        </div>
+
+        <div class="player-controls">
+            <div class="control-buttons">
+                <button class="control-btn shuffle-btn">
+                    <i class="fas fa-random"></i>
+                </button>
+                <button class="control-btn prev-btn">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                <button class="control-btn play-btn">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button class="control-btn next-btn">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+                <button class="control-btn repeat-btn">
+                    <i class="fas fa-redo"></i>
+                </button>
+            </div>
+            
+            <div class="progress-container">
+                <span class="time-stamp">0:00</span>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                    <div class="progress-handle"></div>
+                </div>
+                <span class="time-stamp">0:00</span>
+            </div>
+        </div>
+
+        <div class="volume-controls">
+            <button class="control-btn queue-btn">
+                <i class="fas fa-list-ul"></i>
+            </button>
+            <button class="control-btn connect-btn">
+                <i class="fas fa-tv"></i>
+            </button>
+            <div class="volume-container">
+                <button class="control-btn volume-btn">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <div class="volume-slider">
+                    <input type="range" min="0" max="100" value="70">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+</html>

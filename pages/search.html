@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search - Solify</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Circular+Std:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-music"></i>
+                <span>Solify</span>
+            </div>
+        </div>
+        
+        <div class="nav-menu">
+            <div class="nav-section">
+                <a href="../index.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-search"></i>
+                    <span>Search</span>
+                </a>
+                <a href="library.html" class="nav-item">
+                    <i class="fas fa-book"></i>
+                    <span>Your Library</span>
+                </a>
+                <a href="browse.html" class="nav-item">
+                    <i class="fas fa-compass"></i>
+                    <span>Browse</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <header class="top-bar">
+            <div class="nav-controls">
+                <button class="nav-btn" id="back-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="nav-btn" id="forward-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="user-controls">
+                <div class="upgrade-btn">
+                    <span>Upgrade</span>
+                </div>
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=32&h=32&fit=crop&crop=face" alt="User Avatar">
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Content Area -->
+        <div class="content-area">
+            <!-- Search Header -->
+            <section class="search-header">
+                <div class="search-container">
+                    <div class="search-box-large">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="What do you want to listen to?" id="main-search-input" autofocus>
+                        <button class="search-clear" id="search-clear" style="display: none;">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Searches -->
+            <section class="recent-searches" id="recent-searches">
+                <div class="section-header">
+                    <h2>Recent searches</h2>
+                    <button class="clear-all-btn" id="clear-recent">Clear all</button>
+                </div>
+                <div class="recent-list">
+                    <div class="recent-item">
+                        <div class="recent-icon">
+                            <i class="fas fa-history"></i>
+                        </div>
+                        <span>the weeknd</span>
+                        <button class="remove-recent">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="recent-item">
+                        <div class="recent-icon">
+                            <i class="fas fa-history"></i>
+                        </div>
+                        <span>pop music</span>
+                        <button class="remove-recent">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="recent-item">
+                        <div class="recent-icon">
+                            <i class="fas fa-history"></i>
+                        </div>
+                        <span>dua lipa</span>
+                        <button class="remove-recent">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Search Results -->
+            <div class="search-results" id="search-results" style="display: none;">
+                <!-- Top Result -->
+                <section class="results-section">
+                    <h2>Top result</h2>
+                    <div class="top-result-card" id="top-result">
+                        <div class="top-result-image">
+                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=92&h=92&fit=crop" alt="Top Result">
+                            <button class="play-btn-overlay">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                        <div class="top-result-info">
+                            <h3>Blinding Lights</h3>
+                            <p>Song • The Weeknd</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Songs Results -->
+                <section class="results-section">
+                    <h2>Songs</h2>
+                    <div class="songs-results" id="songs-results">
+                        <div class="song-result-item">
+                            <div class="song-index">1</div>
+                            <div class="song-image">
+                                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=40&h=40&fit=crop" alt="Song">
+                                <button class="play-btn-small">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                            <div class="song-info">
+                                <h4>Blinding Lights</h4>
+                                <p>The Weeknd</p>
+                            </div>
+                            <div class="song-album">After Hours</div>
+                            <div class="song-duration">3:20</div>
+                            <div class="song-actions">
+                                <button class="action-btn heart-btn">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                                <button class="action-btn more-btn">
+                                    <i class="fas fa-ellipsis-h"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="song-result-item">
+                            <div class="song-index">2</div>
+                            <div class="song-image">
+                                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=40&h=40&fit=crop" alt="Song">
+                                <button class="play-btn-small">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                            <div class="song-info">
+                                <h4>Save Your Tears</h4>
+                                <p>The Weeknd & Ariana Grande</p>
+                            </div>
+                            <div class="song-album">After Hours (Deluxe)</div>
+                            <div class="song-duration">3:35</div>
+                            <div class="song-actions">
+                                <button class="action-btn heart-btn">
+                                    <i class="fas fa-heart"></i>
+                                </button>
+                                <button class="action-btn more-btn">
+                                    <i class="fas fa-ellipsis-h"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Artists Results -->
+                <section class="results-section">
+                    <h2>Artists</h2>
+                    <div class="artists-results">
+                        <div class="artist-card">
+                            <div class="artist-image">
+                                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=160&h=160&fit=crop&crop=face" alt="Artist">
+                            </div>
+                            <div class="artist-info">
+                                <h4>The Weeknd</h4>
+                                <p>Artist • 47.8M monthly listeners</p>
+                            </div>
+                            <button class="follow-btn">Follow</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Albums Results -->
+                <section class="results-section">
+                    <h2>Albums</h2>
+                    <div class="albums-results">
+                        <div class="album-card">
+                            <div class="album-image">
+                                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=160&h=160&fit=crop" alt="Album">
+                                <div class="play-overlay">
+                                    <button class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="album-info">
+                                <h4>After Hours</h4>
+                                <p>The Weeknd • 2020</p>
+                            </div>
+                        </div>
+                        
+                        <div class="album-card">
+                            <div class="album-image">
+                                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=160&h=160&fit=crop" alt="Album">
+                                <div class="play-overlay">
+                                    <button class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="album-info">
+                                <h4>Dawn FM</h4>
+                                <p>The Weeknd • 2022</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Playlists Results -->
+                <section class="results-section">
+                    <h2>Playlists</h2>
+                    <div class="playlists-results">
+                        <div class="playlist-card">
+                            <div class="playlist-image">
+                                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=160&h=160&fit=crop" alt="Playlist">
+                                <div class="play-overlay">
+                                    <button class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="playlist-info">
+                                <h4>The Weeknd Mix</h4>
+                                <p>By Solify • The Weeknd, Drake, Travis Scott and more</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Browse Categories -->
+            <section class="browse-categories" id="browse-categories">
+                <h2>Browse all</h2>
+                <div class="categories-grid">
+                    <div class="category-card" style="background: linear-gradient(135deg, #1e3c72, #2a5298);">
+                        <h3>Pop</h3>
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&h=100&fit=crop" alt="Pop">
+                    </div>
+                    <div class="category-card" style="background: linear-gradient(135deg, #8360c3, #2ebf91);">
+                        <h3>Hip-Hop</h3>
+                        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=100&h=100&fit=crop" alt="Hip-Hop">
+                    </div>
+                    <div class="category-card" style="background: linear-gradient(135deg, #ff6b6b, #feca57);">
+                        <h3>Rock</h3>
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=100&h=100&fit=crop" alt="Rock">
+                    </div>
+                    <div class="category-card" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <h3>Alternative</h3>
+                        <img src="https://images.unsplash.com/photo-1520170350707-b2da59970118?w=100&h=100&fit=crop" alt="Alternative">
+                    </div>
+                    <div class="category-card" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <h3>Electronic</h3>
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=100&h=100&fit=crop" alt="Electronic">
+                    </div>
+                    <div class="category-card" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        <h3>Jazz</h3>
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&h=100&fit=crop" alt="Jazz">
+                    </div>
+                    <div class="category-card" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                        <h3>Classical</h3>
+                        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=100&h=100&fit=crop" alt="Classical">
+                    </div>
+                    <div class="category-card" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+                        <h3>Country</h3>
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=100&h=100&fit=crop" alt="Country">
+                    </div>
+                    <div class="category-card" style="background: linear-gradient(135deg, #a8edea, #fed6e3);">
+                        <h3>R&B</h3>
+                        <img src="https://images.unsplash.com/photo-1520170350707-b2da59970118?w=100&h=100&fit=crop" alt="R&B">
+                    </div>
+                    <div class="category-card" style="background: linear-gradient(135deg, #d299c2, #fef9d7);">
+                        <h3>Indie</h3>
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=100&h=100&fit=crop" alt="Indie">
+                    </div>
+                    <div class="category-card" style="background: linear-gradient(135deg, #89f7fe, #66a6ff);">
+                        <h3>Latin</h3>
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=100&h=100&fit=crop" alt="Latin">
+                    </div>
+                    <div class="category-card" style="background: linear-gradient(135deg, #fdbb2d, #22c1c3);">
+                        <h3>Reggae</h3>
+                        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=100&h=100&fit=crop" alt="Reggae">
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Now Playing Bar -->
+    <div class="now-playing-bar">
+        <div class="track-info">
+            <div class="track-image">
+                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=56&h=56&fit=crop" alt="Current Track">
+            </div>
+            <div class="track-details">
+                <div class="track-name">Choose a song</div>
+                <div class="track-artist">Select music to play</div>
+            </div>
+            <button class="heart-btn">
+                <i class="fas fa-heart"></i>
+            </button>
+        </div>
+
+        <div class="player-controls">
+            <div class="control-buttons">
+                <button class="control-btn shuffle-btn">
+                    <i class="fas fa-random"></i>
+                </button>
+                <button class="control-btn prev-btn">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                <button class="control-btn play-btn">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button class="control-btn next-btn">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+                <button class="control-btn repeat-btn">
+                    <i class="fas fa-redo"></i>
+                </button>
+            </div>
+            
+            <div class="progress-container">
+                <span class="time-stamp">0:00</span>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                    <div class="progress-handle"></div>
+                </div>
+                <span class="time-stamp">0:00</span>
+            </div>
+        </div>
+
+        <div class="volume-controls">
+            <button class="control-btn queue-btn">
+                <i class="fas fa-list-ul"></i>
+            </button>
+            <button class="control-btn connect-btn">
+                <i class="fas fa-tv"></i>
+            </button>
+            <div class="volume-container">
+                <button class="control-btn volume-btn">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <div class="volume-slider">
+                    <input type="range" min="0" max="100" value="70">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+</html>

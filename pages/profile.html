@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Solify</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Circular+Std:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-music"></i>
+                <span>Solify</span>
+            </div>
+        </div>
+        
+        <div class="nav-menu">
+            <div class="nav-section">
+                <a href="../index.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="search.html" class="nav-item">
+                    <i class="fas fa-search"></i>
+                    <span>Search</span>
+                </a>
+                <a href="library.html" class="nav-item">
+                    <i class="fas fa-book"></i>
+                    <span>Your Library</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <header class="top-bar profile-top-bar">
+            <div class="nav-controls">
+                <button class="nav-btn" id="back-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="nav-btn" id="forward-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="user-controls">
+                <div class="upgrade-btn">
+                    <span>Upgrade</span>
+                </div>
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=32&h=32&fit=crop&crop=face" alt="User Avatar">
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Content Area -->
+        <div class="content-area">
+            <!-- Profile Header -->
+            <section class="profile-header">
+                <div class="profile-cover">
+                    <div class="profile-avatar-large">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=232&h=232&fit=crop&crop=face" alt="Profile Avatar">
+                    </div>
+                    <div class="profile-info">
+                        <span class="profile-type">Profile</span>
+                        <h1 class="profile-name">John Doe</h1>
+                        <div class="profile-stats">
+                            <span class="stat">23 Public Playlists</span>
+                            <span class="dot">•</span>
+                            <span class="stat">156 Followers</span>
+                            <span class="dot">•</span>
+                            <span class="stat">89 Following</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="profile-actions">
+                    <button class="btn-follow">Follow</button>
+                    <button class="btn-more">
+                        <i class="fas fa-ellipsis-h"></i>
+                    </button>
+                    <button class="btn-play-profile">
+                        <i class="fas fa-play"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Profile Navigation -->
+            <section class="profile-nav">
+                <div class="profile-tabs">
+                    <button class="profile-tab active" data-tab="overview">Overview</button>
+                    <button class="profile-tab" data-tab="public-playlists">Public Playlists</button>
+                    <button class="profile-tab" data-tab="followers">Followers</button>
+                    <button class="profile-tab" data-tab="following">Following</button>
+                </div>
+            </section>
+
+            <!-- Profile Content -->
+            <div class="profile-content">
+                <!-- Overview Tab -->
+                <div class="profile-tab-content active" id="overview">
+                    <!-- Top Artists -->
+                    <section class="content-section">
+                        <div class="section-header">
+                            <h2>Top artists this month</h2>
+                            <span class="privacy-note">Only visible to you</span>
+                        </div>
+                        <div class="artists-grid">
+                            <div class="artist-card-small">
+                                <div class="artist-image">
+                                    <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=120&h=120&fit=crop&crop=face" alt="Artist">
+                                </div>
+                                <h4>The Weeknd</h4>
+                                <p>Artist</p>
+                            </div>
+                            <div class="artist-card-small">
+                                <div class="artist-image">
+                                    <img src="https://images.unsplash.com/photo-1494790108755-2616c0763c5c?w=120&h=120&fit=crop&crop=face" alt="Artist">
+                                </div>
+                                <h4>Dua Lipa</h4>
+                                <p>Artist</p>
+                            </div>
+                            <div class="artist-card-small">
+                                <div class="artist-image">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&h=120&fit=crop&crop=face" alt="Artist">
+                                </div>
+                                <h4>Ed Sheeran</h4>
+                                <p>Artist</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Top Tracks -->
+                    <section class="content-section">
+                        <div class="section-header">
+                            <h2>Top tracks this month</h2>
+                            <span class="privacy-note">Only visible to you</span>
+                        </div>
+                        <div class="top-tracks-list">
+                            <div class="track-item">
+                                <div class="track-index">1</div>
+                                <div class="track-image">
+                                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=40&h=40&fit=crop" alt="Track">
+                                </div>
+                                <div class="track-info">
+                                    <h4>Blinding Lights</h4>
+                                    <p>The Weeknd</p>
+                                </div>
+                                <button class="play-btn-small">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="track-item">
+                                <div class="track-index">2</div>
+                                <div class="track-image">
+                                    <img src="https://images.unsplash.com/photo-1520170350707-b2da59970118?w=40&h=40&fit=crop" alt="Track">
+                                </div>
+                                <div class="track-info">
+                                    <h4>Levitating</h4>
+                                    <p>Dua Lipa</p>
+                                </div>
+                                <button class="play-btn-small">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="track-item">
+                                <div class="track-index">3</div>
+                                <div class="track-image">
+                                    <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=40&h=40&fit=crop" alt="Track">
+                                </div>
+                                <div class="track-info">
+                                    <h4>Shape of You</h4>
+                                    <p>Ed Sheeran</p>
+                                </div>
+                                <button class="play-btn-small">
+                                    <i class="fas fa-play"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Recent Playlists -->
+                    <section class="content-section">
+                        <div class="section-header">
+                            <h2>Recently created</h2>
+                        </div>
+                        <div class="card-grid">
+                            <div class="music-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=200&h=200&fit=crop" alt="Playlist">
+                                    <div class="play-overlay">
+                                        <button class="play-button">
+                                            <i class="fas fa-play"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="card-content">
+                                    <h3>My Chill Mix</h3>
+                                    <p>By John Doe • 34 songs</p>
+                                </div>
+                            </div>
+                            
+                            <div class="music-card">
+                                <div class="card-image">
+                                    <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=200&h=200&fit=crop" alt="Playlist">
+                                    <div class="play-overlay">
+                                        <button class="play-button">
+                                            <i class="fas fa-play"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="card-content">
+                                    <h3>Road Trip Vibes</h3>
+                                    <p>By John Doe • 67 songs</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Public Playlists Tab -->
+                <div class="profile-tab-content" id="public-playlists">
+                    <div class="playlists-header">
+                        <div class="playlists-count">23 results</div>
+                        <div class="playlists-sort">
+                            <button class="sort-btn">
+                                <span>Recently created</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="playlists-grid">
+                        <div class="music-card">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=200&h=200&fit=crop" alt="Playlist">
+                                <div class="play-overlay">
+                                    <button class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Ultimate Pop Hits</h3>
+                                <p>By John Doe • 89 songs</p>
+                            </div>
+                        </div>
+                        
+                        <div class="music-card">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=200&h=200&fit=crop" alt="Playlist">
+                                <div class="play-overlay">
+                                    <button class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Late Night Jazz</h3>
+                                <p>By John Doe • 45 songs</p>
+                            </div>
+                        </div>
+                        
+                        <div class="music-card">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=200&h=200&fit=crop" alt="Playlist">
+                                <div class="play-overlay">
+                                    <button class="play-button">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Workout Energy</h3>
+                                <p>By John Doe • 78 songs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Followers Tab -->
+                <div class="profile-tab-content" id="followers">
+                    <div class="followers-list">
+                        <div class="follower-item">
+                            <div class="follower-avatar">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616c0763c5c?w=48&h=48&fit=crop&crop=face" alt="Follower">
+                            </div>
+                            <div class="follower-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>12 public playlists</p>
+                            </div>
+                            <button class="follow-btn">Follow</button>
+                        </div>
+                        
+                        <div class="follower-item">
+                            <div class="follower-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=48&h=48&fit=crop&crop=face" alt="Follower">
+                            </div>
+                            <div class="follower-info">
+                                <h4>Mike Chen</h4>
+                                <p>8 public playlists</p>
+                            </div>
+                            <button class="follow-btn">Follow</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Following Tab -->
+                <div class="profile-tab-content" id="following">
+                    <div class="following-list">
+                        <div class="following-item">
+                            <div class="following-avatar">
+                                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=48&h=48&fit=crop&crop=face" alt="Following">
+                            </div>
+                            <div class="following-info">
+                                <h4>The Weeknd</h4>
+                                <p>Artist • 47.8M monthly listeners</p>
+                            </div>
+                            <button class="following-btn">Following</button>
+                        </div>
+                        
+                        <div class="following-item">
+                            <div class="following-avatar">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616c0763c5c?w=48&h=48&fit=crop&crop=face" alt="Following">
+                            </div>
+                            <div class="following-info">
+                                <h4>Dua Lipa</h4>
+                                <p>Artist • 32.1M monthly listeners</p>
+                            </div>
+                            <button class="following-btn">Following</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Now Playing Bar -->
+    <div class="now-playing-bar">
+        <div class="track-info">
+            <div class="track-image">
+                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=56&h=56&fit=crop" alt="Current Track">
+            </div>
+            <div class="track-details">
+                <div class="track-name">Choose a song</div>
+                <div class="track-artist">Select music to play</div>
+            </div>
+            <button class="heart-btn">
+                <i class="fas fa-heart"></i>
+            </button>
+        </div>
+
+        <div class="player-controls">
+            <div class="control-buttons">
+                <button class="control-btn shuffle-btn">
+                    <i class="fas fa-random"></i>
+                </button>
+                <button class="control-btn prev-btn">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                <button class="control-btn play-btn">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button class="control-btn next-btn">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+                <button class="control-btn repeat-btn">
+                    <i class="fas fa-redo"></i>
+                </button>
+            </div>
+            
+            <div class="progress-container">
+                <span class="time-stamp">0:00</span>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                    <div class="progress-handle"></div>
+                </div>
+                <span class="time-stamp">0:00</span>
+            </div>
+        </div>
+
+        <div class="volume-controls">
+            <button class="control-btn queue-btn">
+                <i class="fas fa-list-ul"></i>
+            </button>
+            <button class="control-btn connect-btn">
+                <i class="fas fa-tv"></i>
+            </button>
+            <div class="volume-container">
+                <button class="control-btn volume-btn">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <div class="volume-slider">
+                    <input type="range" min="0" max="100" value="70">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+</html>

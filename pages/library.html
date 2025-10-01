@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Library - Solify</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Circular+Std:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-music"></i>
+                <span>Solify</span>
+            </div>
+        </div>
+        
+        <div class="nav-menu">
+            <div class="nav-section">
+                <a href="../index.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="search.html" class="nav-item">
+                    <i class="fas fa-search"></i>
+                    <span>Search</span>
+                </a>
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-book"></i>
+                    <span>Your Library</span>
+                </a>
+                <a href="browse.html" class="nav-item">
+                    <i class="fas fa-compass"></i>
+                    <span>Browse</span>
+                </a>
+            </div>
+            
+            <div class="nav-section">
+                <div class="nav-header">
+                    <span>Create</span>
+                </div>
+                <a href="#" class="nav-item" id="create-playlist">
+                    <i class="fas fa-plus-square"></i>
+                    <span>Create Playlist</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-heart"></i>
+                    <span>Liked Songs</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Bar -->
+        <header class="top-bar">
+            <div class="nav-controls">
+                <button class="nav-btn" id="back-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="nav-btn" id="forward-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="user-controls">
+                <div class="upgrade-btn">
+                    <span>Upgrade</span>
+                </div>
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=32&h=32&fit=crop&crop=face" alt="User Avatar">
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Content Area -->
+        <div class="content-area">
+            <!-- Library Header -->
+            <section class="library-page-header">
+                <div class="library-title">
+                    <h1>Your Library</h1>
+                    <button class="create-btn" id="create-new">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                </div>
+                
+                <div class="library-filters">
+                    <div class="filter-tabs">
+                        <button class="filter-tab active" data-filter="all">All</button>
+                        <button class="filter-tab" data-filter="playlists">Playlists</button>
+                        <button class="filter-tab" data-filter="artists">Artists</button>
+                        <button class="filter-tab" data-filter="albums">Albums</button>
+                        <button class="filter-tab" data-filter="podcasts">Podcasts</button>
+                    </div>
+                    
+                    <div class="sort-options">
+                        <div class="search-library">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Search in Your Library" id="library-search">
+                        </div>
+                        <button class="sort-btn" id="sort-dropdown">
+                            <span>Recently played</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="view-toggle">
+                            <button class="view-btn active" data-view="list">
+                                <i class="fas fa-list"></i>
+                            </button>
+                            <button class="view-btn" data-view="grid">
+                                <i class="fas fa-th-large"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Library Content -->
+            <section class="library-content">
+                <!-- Liked Songs (Always First) -->
+                <div class="library-item liked-songs">
+                    <div class="item-image">
+                        <div class="liked-songs-cover">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="item-info">
+                        <h3>Liked Songs</h3>
+                        <p><span class="item-pin"><i class="fas fa-thumbtack"></i></span> 234 liked songs</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="download-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                        <button class="play-btn-item">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Recently Played -->
+                <div class="library-item recently-played">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=64&h=64&fit=crop" alt="Recently Played">
+                    </div>
+                    <div class="item-info">
+                        <h3>Recently Played</h3>
+                        <p>Made for you • 50 songs</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="download-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                        <button class="play-btn-item">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- User Playlists -->
+                <div class="library-item playlist">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=64&h=64&fit=crop" alt="My Playlist">
+                    </div>
+                    <div class="item-info">
+                        <h3>My Playlist #1</h3>
+                        <p>Playlist • 23 songs</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="download-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                        <button class="play-btn-item">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="more-btn">
+                            <i class="fas fa-ellipsis-h"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="library-item playlist">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=64&h=64&fit=crop" alt="Chill Vibes">
+                    </div>
+                    <div class="item-info">
+                        <h3>Chill Vibes</h3>
+                        <p>Playlist • 67 songs</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="download-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                        <button class="play-btn-item">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="more-btn">
+                            <i class="fas fa-ellipsis-h"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Artists -->
+                <div class="library-item artist">
+                    <div class="item-image artist-image">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=64&h=64&fit=crop&crop=face" alt="The Weeknd">
+                    </div>
+                    <div class="item-info">
+                        <h3>The Weeknd</h3>
+                        <p>Artist</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="follow-btn-small following">
+                            <i class="fas fa-check"></i>
+                            Following
+                        </button>
+                        <button class="play-btn-item">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="library-item artist">
+                    <div class="item-image artist-image">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616c0763c5c?w=64&h=64&fit=crop&crop=face" alt="Dua Lipa">
+                    </div>
+                    <div class="item-info">
+                        <h3>Dua Lipa</h3>
+                        <p>Artist</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="follow-btn-small following">
+                            <i class="fas fa-check"></i>
+                            Following
+                        </button>
+                        <button class="play-btn-item">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Albums -->
+                <div class="library-item album">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=64&h=64&fit=crop" alt="After Hours">
+                    </div>
+                    <div class="item-info">
+                        <h3>After Hours</h3>
+                        <p>Album • The Weeknd</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="download-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                        <button class="play-btn-item">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="more-btn">
+                            <i class="fas fa-ellipsis-h"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="library-item album">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1520170350707-b2da59970118?w=64&h=64&fit=crop" alt="Future Nostalgia">
+                    </div>
+                    <div class="item-info">
+                        <h3>Future Nostalgia</h3>
+                        <p>Album • Dua Lipa</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="download-btn">
+                            <i class="fas fa-download"></i>
+                        </button>
+                        <button class="play-btn-item">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="more-btn">
+                            <i class="fas fa-ellipsis-h"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- More items would be populated here -->
+                <div class="library-item podcast">
+                    <div class="item-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=64&h=64&fit=crop" alt="Tech Talk">
+                    </div>
+                    <div class="item-info">
+                        <h3>Tech Talk Daily</h3>
+                        <p>Podcast • 156 episodes</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="follow-btn-small following">
+                            <i class="fas fa-check"></i>
+                            Following
+                        </button>
+                        <button class="play-btn-item">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Now Playing Bar -->
+    <div class="now-playing-bar">
+        <div class="track-info">
+            <div class="track-image">
+                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=56&h=56&fit=crop" alt="Current Track">
+            </div>
+            <div class="track-details">
+                <div class="track-name">Choose a song</div>
+                <div class="track-artist">Select music to play</div>
+            </div>
+            <button class="heart-btn">
+                <i class="fas fa-heart"></i>
+            </button>
+        </div>
+
+        <div class="player-controls">
+            <div class="control-buttons">
+                <button class="control-btn shuffle-btn">
+                    <i class="fas fa-random"></i>
+                </button>
+                <button class="control-btn prev-btn">
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                <button class="control-btn play-btn">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button class="control-btn next-btn">
+                    <i class="fas fa-step-forward"></i>
+                </button>
+                <button class="control-btn repeat-btn">
+                    <i class="fas fa-redo"></i>
+                </button>
+            </div>
+            
+            <div class="progress-container">
+                <span class="time-stamp">0:00</span>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                    <div class="progress-handle"></div>
+                </div>
+                <span class="time-stamp">0:00</span>
+            </div>
+        </div>
+
+        <div class="volume-controls">
+            <button class="control-btn queue-btn">
+                <i class="fas fa-list-ul"></i>
+            </button>
+            <button class="control-btn connect-btn">
+                <i class="fas fa-tv"></i>
+            </button>
+            <div class="volume-container">
+                <button class="control-btn volume-btn">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+                <div class="volume-slider">
+                    <input type="range" min="0" max="100" value="70">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Create Menu Dropdown -->
+    <div class="create-dropdown" id="create-dropdown">
+        <div class="dropdown-item" data-action="create-playlist">
+            <i class="fas fa-plus-square"></i>
+            Create a new playlist
+        </div>
+        <div class="dropdown-item" data-action="create-folder">
+            <i class="fas fa-folder-plus"></i>
+            Create playlist folder
+        </div>
+    </div>
+
+    <!-- Sort Dropdown -->
+    <div class="sort-dropdown" id="sort-dropdown-menu">
+        <div class="dropdown-item active" data-sort="recent">Recently played</div>
+        <div class="dropdown-item" data-sort="added">Recently added</div>
+        <div class="dropdown-item" data-sort="alphabetical">Alphabetical</div>
+        <div class="dropdown-item" data-sort="creator">Creator</div>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+</html>
